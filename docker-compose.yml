@@ -1,0 +1,6 @@
+services:
+  dotnet.awsecs:
+    image: ${DOCKER_REGISTRY-}dotnetawsecs
+    build:
+      context: .
+      dockerfile: Dotnet.AWSECS/Dockerfile
